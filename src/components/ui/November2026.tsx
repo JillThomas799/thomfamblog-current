@@ -197,7 +197,7 @@ export default function November2026() {
                 <div className="font-semibold text-white border-solid border-black border-2 mr-1 ml-1 mb-2 mt-2 p-1 bg-[#773f3f] ">Visit to Durham and Durham Cathedral.</div> {/*End of news header block*/}
 
               </div> {/*End of individual dated entry design and color template block*/}
- <div className="pr-1 pl-1 md:p-4 font-semibold text- center lg:text-left text-white dark-white border-solid border-black border-2 bg-[#773f3f]">
+ <div className="pr-1 pl-1 md:p-4 font-normal text- center lg:text-left text-white dark-white border-solid border-black border-2 bg-[#773f3f]">
               For those who regularly read the blog, yes we have written about Durham previously but today was important as whilst we have been to the cathedral museum previously, we have on 2 occasions been unable to enter the main body of the cathedral due to it being used for university graduation ceremonies.
               <br />
                 <br />
