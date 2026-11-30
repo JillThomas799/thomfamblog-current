@@ -8,6 +8,10 @@ import Keswick10112026_2 from '/public/imagesresized/Keswick10112026_2.jpg';
 import Keswick10112026_4 from '/public/images/DoNotDelete/Keswick10112026_4.jpg';
 import LangdaleNeolithicAxeTitled from '/public/imagesresized/LangdaleNeolithicAxeTitled.jpg';
 import Durham21112026Titled from '/public/imagesresized/Durham21112026Titled.jpg';
+import AldermanFenwicksHouse from '/public/imagesresized/AldermanFenwicksHouse.jpg';
+import StaircaseAldermanFenwicks from '/public/imagesresized/StaircaseAldermanFenwicks.jpg';
+import CathedralCafe from '/public/imagesresized/CathedralCafe.jpg';
+import GreatHallAF from '/public/imagesresized/GreatHallAF.jpg';
 
 
 export default function November2026() {
@@ -65,8 +69,6 @@ export default function November2026() {
             </div> {/*End of individual dated entry block*/}
           </div>
 
-
-
           <div className="mb-20">
             <div className="flex flex-col max-w-full leading-1.5 sm:p-2 md:p-2 lg:p-2 m-4 border-gray-800 border-solid border-2 bg-[#b55b4b]">
               <div className="text-md md:text-lg max-w-full font-semibold text-white text-center dark:text-white justify-center items-center">
@@ -111,9 +113,6 @@ export default function November2026() {
                       Looking down Derwentwater towards the Jaws of Borrowdale.{" "}
                     </div>
                   </figcaption>
-
-
-
                 </div>           {/*  End of individual dated entry design and color template block */}
               </div> {/*End of individual dated entry block*/}
             </div>
@@ -228,6 +227,88 @@ export default function November2026() {
                 </div>
 </div>
               </div>{/*End of individual dated entry photo album block*/}
+
+ <div className="mb-20">
+            <div className="flex flex-col max-w-full leading-1.5 sm:p-2 md:p-2 lg:p-2 m-4 border-gray-800 border-solid border-2 bg-[#b55b4b]">
+              <div className="text-md md:text-lg max-w-full font-semibold text-white text-center dark:text-white justify-center items-center">
+                <div className="font-semibold py-2 px-12 text-white text-center dark:text-white"> 28th November 2026, Saturday.</div> {/*End of news date block*/}
+                <div className="font-semibold text-white border-solid border-black border-2 mr-1 ml-1 mb-2 mt-2 p-2 bg-[#773f3f]">Day in Newcastle to see Charles Dickens' <em>A Christmas Carol</em> at Alderman Fenwick's House in Pilgrim Street as part of the Dickens Festival North.</div> {/*End of news header block*/}
+
+                <div className="text-left pr-3 pl-3 md:pr-4 md:pl-4 font-normal text-white dark:text-white border-solid border-black border-2 mr-1 ml-1 mb-2 mt-2 px-4 py-4 bg-[#773f3f]">
+                   Charles Dickens toured the North East in 1852, 1858, 1861, and 1867, giving public readings at venues including Newcastle's Assembly Rooms, Town Hall, and Music Hall. He also stayed at the Queen's Head (also referred to as the Queen's Head Hotel or coaching inn and now Alderman Fenwick's House) on Pilgrim Street in Newcastle upon Tyne during his 1850s North East reading tours. It was here we came to see the performance today.
+                  <br />
+                  <br /> 
+                  Dating back to 1670, Alderman Fenwick’s House is one of the most important mercantile townhouses in the North of England. Named after the mayor of Newcastle in 1720, the building has previously served as the Queens Head Hotel and the famous Liberal Club.
+                  <br />
+                  <br />  
+                  His reading tours were very popular, on 27th August 1852, Charles Dickens brought his company of amateur players to the Assembly Rooms on Finkle Street in Newcastle. The rooms had been built for 300 people, but 600 people turned up to see him. 
+                   <br />
+                  <br />
+                    Charles Dickens also had a personal connection to the city through the actress Nelly Ternan. From 1857, Dickens had a long relationship with actress Ellen "Nelly" Ternan, whose theatrical parents lived in Newcastle at 53 Westgate Street (now part of Westgate Road) and later at 113 Pilgrim Street.
+                  <br />
+                  <br />                  
+                  Dickens Festival North is running between mid-November to Christmas Eve this year, and as part of the events organised in historic rooms in the city, we had come to see <em>A Christmas Carol</em>.
+                 <br />
+                  <br />
+
+                  <Image
+                    src={CathedralCafe}
+                    className="block ml-auto mr-auto h-auto w-[90%] md:w-[70%] lg:w-[60%] border-solid border-black-400 border-4 mt-1 mb-4"
+                    alt="Photo of Robin, Cathy, Jill and Bernard in Keswick" />
+                  <figcaption className="novemberFigCaption">
+                    <div className="italic text-center block ml-auto mr-auto w-[90%] md:w-[70%] lg:w-[60%]">
+                      Lunch was at St Nicholas' Cathedral café.{" "}
+                    </div>
+                  </figcaption>
+                  <br />
+
+                  <Image
+                    src={AldermanFenwicksHouse}
+                    className="block ml-auto mr-auto h-auto w-[90%] md:w-[70%] lg:w-[60%] border-solid border-black-400 border-4 mt-1 mb-4"
+                    alt="Photo of Jill, Cathy and Robin with the dogs Wilf and Nell by Derwentwater" />
+                  <figcaption className="novemberFigCaption">
+                    <div className="italic text-center block ml-auto mr-auto w-[90%] md:w-[70%] lg:w-[60%]">
+                      Jill and Harry, about to enter Alderman Fenwick's house, 98-100 Pilgrim Street.{" "}
+                    </div>
+                  </figcaption>
+                  <br />
+                  <Image
+                    src={StaircaseAldermanFenwicks}
+                    className="block ml-auto mr-auto h-auto w-[90%] md:w-[70%] lg:w-[60%] border-solid border-black-400 border-4 mt-1 mb-4"
+                    alt="Photo looking down Derwentwater towards the Jaws of Borrowdale" />
+                  <figcaption className="novemberFigCaption">
+                    <div className="italic text-center block ml-auto mr-auto w-[90%] md:w-[70%] lg:w-[60%]">
+                      The main staircase, seen here, has been completely restored to its original form.{" "}
+                    </div>
+                  </figcaption>
+
+                   <br />
+                  <Image
+                    src={GreatHallAF}
+                    className="block ml-auto mr-auto h-auto w-[90%] md:w-[70%] lg:w-[60%] border-solid border-black-400 border-4 mt-1 mb-4"
+                    alt="Photo looking down Derwentwater towards the Jaws of Borrowdale" />
+                  <figcaption className="novemberFigCaption">
+                    <div className="italic text-center block ml-auto mr-auto w-[90%] md:w-[70%] lg:w-[60%]">
+                      The Great Hall, Alderman Fenwick's House, where all the action took place{" "}
+                    </div>
+                  </figcaption>
+
+
+
+                </div>           {/*  End of individual dated entry design and color template block */}
+              </div> {/*End of individual dated entry block*/}
+            </div>
+          </div>
+
+
+
+
+
+
+
+
+
+
            
 
 
