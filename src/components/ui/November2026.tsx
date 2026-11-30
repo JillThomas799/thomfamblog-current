@@ -254,7 +254,7 @@ export default function November2026() {
                   <Image
                     src={CathedralCafe}
                     className="block ml-auto mr-auto h-auto w-[90%] md:w-[70%] lg:w-[60%] border-solid border-black-400 border-4 mt-1 mb-4"
-                    alt="Photo of Robin, Cathy, Jill and Bernard in Keswick" />
+                    alt="Photo of Bernard and Harry at St Nicholas' cathedral café" />
                   <figcaption className="novemberFigCaption">
                     <div className="italic text-center block ml-auto mr-auto w-[90%] md:w-[70%] lg:w-[60%]">
                       Lunch was at St Nicholas' Cathedral café.{" "}
@@ -265,7 +265,7 @@ export default function November2026() {
                   <Image
                     src={AldermanFenwicksHouse}
                     className="block ml-auto mr-auto h-auto w-[90%] md:w-[70%] lg:w-[60%] border-solid border-black-400 border-4 mt-1 mb-4"
-                    alt="Photo of Jill, Cathy and Robin with the dogs Wilf and Nell by Derwentwater" />
+                    alt="Photo of Jill and Harry, about to enter Alderman Fenwick's house, 98-100 Pilgrim Street." />
                   <figcaption className="novemberFigCaption">
                     <div className="italic text-center block ml-auto mr-auto w-[90%] md:w-[70%] lg:w-[60%]">
                       Jill and Harry, about to enter Alderman Fenwick's house, 98-100 Pilgrim Street.{" "}
@@ -275,7 +275,7 @@ export default function November2026() {
                   <Image
                     src={StaircaseAldermanFenwicks}
                     className="block ml-auto mr-auto h-auto w-[90%] md:w-[70%] lg:w-[60%] border-solid border-black-400 border-4 mt-1 mb-4"
-                    alt="Photo looking down Derwentwater towards the Jaws of Borrowdale" />
+                    alt="Photo of  the main staircase, seen here, has been completely restored to its original form." />
                   <figcaption className="novemberFigCaption">
                     <div className="italic text-center block ml-auto mr-auto w-[90%] md:w-[70%] lg:w-[60%]">
                       The main staircase, seen here, has been completely restored to its original form.{" "}
@@ -286,7 +286,7 @@ export default function November2026() {
                   <Image
                     src={GreatHallAF}
                     className="block ml-auto mr-auto h-auto w-[90%] md:w-[70%] lg:w-[60%] border-solid border-black-400 border-4 mt-1 mb-4"
-                    alt="Photo looking down Derwentwater towards the Jaws of Borrowdale" />
+                    alt="Photo of the Great Hall, Alderman Fenwick's House" />
                   <figcaption className="novemberFigCaption">
                     <div className="italic text-center block ml-auto mr-auto w-[90%] md:w-[70%] lg:w-[60%]">
                       The Great Hall, Alderman Fenwick's House, where all the action took place{" "}
