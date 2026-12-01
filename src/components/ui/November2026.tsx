@@ -250,18 +250,6 @@ export default function November2026() {
                   Dickens Festival North is running between mid-November to Christmas Eve this year, and as part of the events organised in historic rooms in the city, we had come to see <em>A Christmas Carol</em>.
                  <br />
                   <br />
-
-                  {/* <Image
-                    src={CathedralCafe}
-                    className="block ml-auto mr-auto h-auto w-[90%] md:w-[70%] lg:w-[60%] border-solid border-black-400 border-4 mt-1 mb-4"
-                    alt="Photo of Bernard and Harry at St Nicholas' cathedral café" /> */}
-                  <figcaption className="novemberFigCaption">
-                    <div className="italic text-center block ml-auto mr-auto w-[90%] md:w-[70%] lg:w-[60%]">
-                      Lunch was at St Nicholas' Cathedral café.{" "}
-                    </div>
-                  </figcaption>
-                  <br />
-
                   <Image
                     src={AldermanFenwicksHouse}
                     className="block ml-auto mr-auto h-auto w-[90%] md:w-[70%] lg:w-[60%] border-solid border-black-400 border-4 mt-1 mb-4"
