@@ -27,13 +27,13 @@ export default function December2026() {
       <div className="flex flex-col max-w-full leading-1.5 pr-3 pl-3 sm:p-2 md:p-2 lg:p-2 m-4 border-gray-800 border-solid border-2 bg-[#165b33] ">
          <div className="text-md md:text-lg max-w-full font-normal text-white text-center dark:text-white justify-center items-center">
         <div className="text-center text-white font-normal border-black border-solid border-2 mr-1 ml-1 mb-4 mt-4 px-4 py-4 bg-[#bb252b]">
-         It is December 2025 and therefore will soon be Christmas. Click on the snowman shaker display above to create a beautiful animated snow storm.
+         It is December 2026 and we have resurrected one of our favourite blog animation displays, the snowstorm shaker snowman. Click on the snowman shaker display above to activate the snow storm.
          <br />
          <br />
-          All is well here in North Cumbria. The pheasant is back in the garden, looking relatively benign compared to the pheasant we encountered on a country lane last month which refused to move out of the way and then started physically attacking the car! Apparently though pheasants can be very unpredictably aggressive, even if they at first appear friendly, so it is important to take care.
+         There is plenty going on this month as we continue to work at the Tullie Museum and Art Gallery in Carlisle one morning a week as gallery engagers and have settled quite well into our respective roles now. It is the Volunteers Christmas dinner this month, so we are looking forward to attending that.
          <br />
          <br />
-         It is a busy month this month as we are meeting friends in the National Park and heading down South to London and the South East to see relatives and go out for Christmas lunch and seasonal cheer before returning back for Christmas with the family back home.
+         As usual, we will be heading down South to London and the South East to see relatives and go out for Christmas lunch and seasonal cheer before returning back for Christmas with the family back home. Elena is meeting up with Willow's family this Christmas in Yorkshire, so it will be ourselves and Harry for Christmas back here
           <br />
          <br />
          <Image
