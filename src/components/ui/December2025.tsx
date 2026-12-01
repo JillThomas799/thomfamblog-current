@@ -1,6 +1,5 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import "./December2025.css"; 
 import SnowmanShakerDisplay from './snowmanshakerdisplay';
 import AdventCalendar from '/public/imagesresized/AdventCalendar.jpg';
 import LambLennieHat from '/public/imagesresized/LambLennieHat.jpg';

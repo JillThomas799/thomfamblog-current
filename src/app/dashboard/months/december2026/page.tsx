@@ -3,7 +3,7 @@ import { currentUser } from "@clerk/nextjs/server";
 import { getPosts } from '@/actions/post.action';
 import CreatePost from "@/components/ui/CreatePost";
 import PostCard from "@/components/ui/PostCard";
-import December2025 from "@/components/ui/December2025";
+import December2026 from "@/components/ui/December2026";
 import BlogMenuBar from "@/components/ui/blogmenubar";
 
 
@@ -23,7 +23,7 @@ export default async function Home() {
         
     <div className="col-span-1 md:col-span-2 p-2 gap-3 ">
     <div>
-    <December2025 />
+    <December2026 />
        </div>
     </div>
     <div className="md:col-start-3 gap-2"> 
