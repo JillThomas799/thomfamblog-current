@@ -4,7 +4,7 @@ import SnowmanShakerDisplay from './snowmanshakerdisplay';
 import AdventCalendar from '/public/imagesresized/AdventCalendar.jpg';
 import CatAdvent from '/public/imagesresized/CatAdvent.jpg';
 import ChristmasTree2026 from '/public/imagesresized/ChristmasTree2026.jpg';
-import VolunteerChristmasDinner from '/public/imagesresized/VolunteerChristmasDinner.jpg';
+import VolunteerChristmasDInner from '/public/imagesresized/VolunteerChristmasDInner.jpg';
 
 
 
@@ -72,7 +72,7 @@ export default function December2026() {
          <br />
 
           <Image
-                  src={ VolunteerChristmasDinner }
+                  src={ VolunteerChristmasDInner }
                   className="block ml-auto mr-auto h-auto w-[100%] md:w-[75%] lg:w-[60%] border-solid border-black-400 border-4 mt-1 mb-6 rounded-[70%] transform transition hover:scale-150"
                   alt="Photo of the volunteers at the Christmas dinner"
                 />
