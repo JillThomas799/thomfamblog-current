@@ -77,7 +77,7 @@ export default function December2026() {
                   className="block ml-auto mr-auto h-auto w-[100%] md:w-[75%] lg:w-[60%] border-solid border-black-400 border-4 mt-1 mb-6 rounded-[70%] transform transition hover:scale-150"
                   alt="Photo of the volunteers at the Christmas dinner"
                 />
-                <div className="flex flex-col mr-[10%] ml-[10%] bg-[#CAA906] border-solid border-black border-2 text-white font-semibold items-center mb-8 p-4">The volunteers' Christmas Dinner. </div>
+                <div className="flex flex-col mr-[10%] ml-[10%] bg-[#CAA906] border-solid border-black border-2 text-white font-semibold items-center mb-8 p-4">The Volunteers' Christmas Dinner. </div>
           </div>{" "}
   </div>
       </div>
