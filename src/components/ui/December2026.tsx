@@ -3,7 +3,6 @@ import Link from 'next/link'
 import SnowmanShakerDisplay from './snowmanshakerdisplay';
 import AdventCalendar from '/public/imagesresized/AdventCalendar.jpg';
 import CatAdvent from '/public/imagesresized/CatAdvent.jpg';
-import LambLennieHat from '/public/imagesresized/LambLennieHat.jpg';
 import ChristmasTree2026 from '/public/imagesresized/ChristmasTree2026.jpg';
 import VolunteerChristmasDinner from '/public/imagesresized/VolunteerChristmasDinner.jpg';
 
