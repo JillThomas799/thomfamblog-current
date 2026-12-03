@@ -1,0 +1,93 @@
+/* css gold dust animation */
+
+.goldDustStage {
+  position: relative;
+  min-height: 100vh;
+  overflow: visible;
+  background: radial-gradient(circle at top, #1f1910 0%, #090806 75%);
+  display: grid;
+  place-items: center;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  color: #fff3c4;
+  font-family: system-ui, sans-serif;
+}
+
+.dustLayer {
+  position: absolute;
+  inset: -25%;
+  pointer-events: none;
+  background-repeat: repeat;
+  will-change: transform, opacity;
+}
+
+.dustLayer--back {
+  background-image:
+    radial-gradient(3px 3px at 15% 25%, rgba(255, 215, 110, 0.75), transparent),
+    radial-gradient(
+      3.5px 3.5px at 55% 70%,
+      rgba(245, 185, 66, 0.65),
+      transparent
+    ),
+    radial-gradient(4px 4px at 82% 35%, rgba(255, 236, 179, 0.8), transparent),
+    radial-gradient(3px 3px at 35% 85%, rgba(212, 160, 48, 0.6), transparent);
+  background-size: 260px 260px;
+  animation:
+    driftDown 18s linear infinite,
+    twinkle 4.5s ease-in-out infinite alternate;
+}
+
+.dustLayer--front {
+  background-image:
+    radial-gradient(3px 3px at 25% 40%, rgba(255, 224, 130, 0.9), transparent),
+    radial-gradient(2px 2px at 70% 20%, rgba(255, 245, 200, 0.85), transparent),
+    radial-gradient(
+      2.5px 2.5px at 45% 60%,
+      rgba(235, 175, 52, 0.75),
+      transparent
+    );
+  background-size: 380px 380px;
+  filter: blur(0.4px);
+  animation:
+    driftDownSway 12s ease-in-out infinite,
+    twinkle 3s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes driftDown {
+  from {
+    transform: translate3d(0, -12%, 0);
+  }
+  to {
+    transform: translate3d(0, 100%, 0);
+  }
+}
+
+@keyframes driftDownSway {
+  0% {
+    transform: translate3d(-1.5%, -10%, 0);
+  }
+  50% {
+    transform: translate3d(1.5%, 0%, 0);
+  }
+  100% {
+    transform: translate3d(-1.5%, 10%, 0);
+  }
+}
+
+@keyframes twinkle {
+  from {
+    opacity: 0.55;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dustLayer {
+    animation: none;
+  }
+}

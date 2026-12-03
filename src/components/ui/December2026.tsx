@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import "./December2026.css";
 import SnowmanShakerDisplay from './snowmanshakerdisplay';
 import AdventCalendar from '/public/imagesresized/AdventCalendar.jpg';
 import CatAdvent from '/public/imagesresized/CatAdvent.jpg';
@@ -9,9 +10,15 @@ import VolunteerChristmasDInner from '/public/imagesresized/VolunteerChristmasDI
 
 
 export default function December2026() {
-  return (   
+  return (  <div>
  <div className=" bg-black border-solid border-8 border- border-[#CAA906]  mb-28"> {/*December block background*/}
+ 
     <div>
+      <div className="goldDustStage">
+  <div className="dustLayer dustLayer--back"></div>
+  <div className="dustLayer dustLayer--front"></div>
+  <div className="content">  </div>
+</div> 
        <div className="text-white text-center font-semibold text-2xl p-3 bg-[#2E1060] border-solid border-4 border-[#CAA906] m-2">December 2026 </div> 
         <div className="block relative mt-[70%] mb-[135%] md:mt-[50%] md:scale-[65%]  md:mb-[100%] lg:scale-80 text-center 
         text-[1.75em] font-bold width-full height-full ">
@@ -84,7 +91,7 @@ export default function December2026() {
       </div>               
       
 
-
+</div>
      </div>
   );
 }
