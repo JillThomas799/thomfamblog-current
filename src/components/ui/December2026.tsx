@@ -19,7 +19,7 @@ export default function December2026() {
   <div className="dustLayer dustLayer--front"></div>
   <div className="content">  </div>
    <div className="text-white text-center font-semibold text-2xl p-4 bg-[#2E1060] border-solid border-4 border-[#CAA906] m-2">December 2026 </div> 
-        <div className="block relative mt-[70%] mb-[135%] md:mt-[50%] md:scale-[65%]  md:mb-[100%] lg:scale-80 text-center 
+        <div className="block relative mt-[70%] mb-[135%] md:mt-[50%] md:scale-[65%]  lg:mb-[60%] lg:scale-80 text-center 
         text-[1.75em] font-bold width-full height-full ">
             <SnowmanShakerDisplay /></div>   
 </div>  
