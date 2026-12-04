@@ -13,16 +13,17 @@ export default function December2026() {
   return (  <div>
  <div className=" bg-black border-solid border-8 border- border-[#CAA906]  mb-28"> {/*December block background*/}
  
-    <div>
+   <div>
       <div className="goldDustStage">
   <div className="dustLayer dustLayer--back"></div>
   <div className="dustLayer dustLayer--front"></div>
   <div className="content">  </div>
-</div> 
-       <div className="text-white text-center font-semibold text-2xl p-3 bg-[#2E1060] border-solid border-4 border-[#CAA906] m-2">December 2026 </div> 
+   <div className="text-white text-center font-semibold text-2xl p-4 bg-[#2E1060] border-solid border-4 border-[#CAA906] m-2">December 2026 </div> 
         <div className="block relative mt-[70%] mb-[135%] md:mt-[50%] md:scale-[65%]  md:mb-[100%] lg:scale-80 text-center 
         text-[1.75em] font-bold width-full height-full ">
             <SnowmanShakerDisplay /></div>   
+</div>  
+      
               
         <div className="mb-20"> 
       <div className="flex flex-col max-w-full leading-1.5 pr-3 pl-3 sm:p-2 md:p-2 lg:p-2 m-4 border-gray-800 border-solid border-2 bg-[#CAA906] ">

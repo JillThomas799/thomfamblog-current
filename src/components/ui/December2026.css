@@ -3,7 +3,7 @@
 .goldDustStage {
   position: relative;
   min-height: 100vh;
-  overflow: visible;
+  overflow: hidden;
   background: radial-gradient(circle at top, #1f1910 0%, #090806 75%);
   display: grid;
   place-items: center;
