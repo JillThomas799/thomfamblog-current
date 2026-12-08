@@ -11,7 +11,7 @@ import VolunteerChristmasDInner from '/public/imagesresized/VolunteerChristmasDI
 
 export default function December2026() {
   return (  <div>
- <div className=" bg-black border-solid border-8 border- border-[#CAA906]  mb-28"> {/*December block background*/}
+ <div className="illuminatingBorder"> {/*December block background*/}
  
    <div>
       <div className="goldDustStage">

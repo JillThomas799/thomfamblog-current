@@ -52,7 +52,7 @@
   background-size: 380px 380px;
   filter: blur(0.4px);
   animation:
-    driftDownSway 12s ease-in-out infinite,
+    driftDownSway 12s infinite,
     twinkle 3s ease-in-out infinite alternate-reverse;
 }
 
@@ -89,5 +89,24 @@
 @media (prefers-reduced-motion: reduce) {
   .dustLayer {
     animation: none;
+  }
+}
+
+/*illuminatingBorder CSS*/
+
+.illuminatingBorder {
+  border: solid 12px;
+  border-color: #caa906;
+  background-color: black;
+  margin-bottom: 28px;
+  animation: illumination 2s linear infinite;
+}
+
+@keyframes illumination {
+  from {
+    border-color: #caa906;
+  }
+  to {
+    border-color: #f4edcd;
   }
 }
