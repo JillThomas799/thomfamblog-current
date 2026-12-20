@@ -89,9 +89,28 @@ export default function December2026() {
   </div>
       </div>
       </div>
-      </div>               
       
+       <div className="mb-20"> 
+      <div className="flex flex-col max-w-full leading-1.5 sm:p-2 md:p-2 lg:p-2 m-4 border-gray-800 border-solid border-2 bg-[#CAA906]">
+         <div className="text-md md:text-lg max-w-full font-semibold text-white text-center dark:text-white justify-center items-center">
+        <div className="font-semibold py-2 px-12 text-white text-center dark:text-white"> 12th - 16th December 2026</div> {/*End of news date block*/} 
+         <div className="font-semibold text-white border-solid border-black border-2 mr-1 ml-1 mb-2 mt-2 px-4 py-4 bg-[#2E1060]">Pre-Christmas visit down South, including visit to the Bayeux Tapestry,</div> {/*End of news header block*/}
+        <div className="font-semibold text-white border-solid border-black border-2 mr-1 ml-1 mb-2 mt-2 px-4 py-4 bg-[#2E1060]"> 
+          Yes, it is that time of year again, time for the annual pre-Christmas trip down South seeing friends and relatives, this year with an additional excitement thrown in, as it included our first permitted trip to see the visiting Bayeux Tapestry at the British Museum in London.
+           <br />
+         <br />
+         Album of our trip to follow shortly.
+         <br />
+         <br />
 
+          
+          </div>{" "}
+  </div>
+      </div>
+      </div>
+      
+      
+      </div>  
 </div>
      </div>
   );
