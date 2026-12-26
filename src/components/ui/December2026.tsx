@@ -95,7 +95,7 @@ export default function December2026() {
           Yes, it is that time of year again, time for the annual pre-Christmas trip down South seeing friends and relatives, this year with an additional excitement thrown in, as it included our first permitted trip to see the visiting Bayeux Tapestry at the British Museum in London.
            <br />
          <br />
-         Album of our trip to follow shortly.
+         We will add the write up and accompanying album for our trip shortly.
          <br />
          <br />
 
