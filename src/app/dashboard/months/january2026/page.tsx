@@ -31,7 +31,7 @@ export default async function Home() {
         {user ? <CreatePost /> : null}
 
          <div className="space-y-2"> 
-          {posts.map((post) => (
+          {posts.map((post: any) => (
             <PostCard key={post.id} post={post} dbUserId={dbUserId} />
           ))} 
         </div>
