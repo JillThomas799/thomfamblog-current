@@ -6,12 +6,13 @@ import AdventCalendar from '/public/imagesresized/AdventCalendar.jpg';
 import CatAdvent from '/public/imagesresized/CatAdvent.jpg';
 import ChristmasTree2026 from '/public/imagesresized/ChristmasTree2026.jpg';
 import VolunteerChristmasDInner from '/public/imagesresized/VolunteerChristmasDInner.jpg';
+import RHSHydeHall14122026Titled from '/public/imagesresized/RHSHydeHall14122026Titled.jpg';
 
 
 
 export default function December2026() {
   return (  <div>
- <div className="bg-black border-solid border-4 border- border-[#165b33]  mb-28"> {/*December block background*/}
+ <div className="bg-black border-solid border-4 border- border-[#CAA906]  mb-28"> {/*December block background*/}
  
    <div>
    <div className="text-white text-center font-semibold text-2xl p-4 bg-[#2E1060] border-solid border-4 border-[#CAA906] m-2">December 2026 </div> 
@@ -90,14 +91,47 @@ export default function December2026() {
       <div className="flex flex-col max-w-full leading-1.5 sm:p-2 md:p-2 lg:p-2 m-4 border-gray-800 border-solid border-2 bg-[#CAA906]">
          <div className="text-md md:text-lg max-w-full font-semibold text-white text-center dark:text-white justify-center items-center">
         <div className="font-semibold py-2 px-12 text-white text-center dark:text-white"> 12th - 16th December 2026</div> {/*End of news date block*/} 
-         <div className="font-semibold text-white border-solid border-black border-2 mr-1 ml-1 mb-2 mt-2 px-4 py-4 bg-[#2E1060]">Pre-Christmas visit down South, including visit to the Bayeux Tapestry,</div> {/*End of news header block*/}
+         <div className="font-semibold text-white border-solid border-black border-2 mr-1 ml-1 mb-2 mt-2 px-4 py-4 bg-[#2E1060]">Pre-Christmas visit down South visiting friends and relatives, including a visit to the Bayeux Tapestry,</div> {/*End of news header block*/}
         <div className="font-semibold text-white border-solid border-black border-2 mr-1 ml-1 mb-2 mt-2 px-4 py-4 bg-[#2E1060]"> 
-          Yes, it is that time of year again, time for the annual pre-Christmas trip down South seeing friends and relatives, this year with an additional excitement thrown in, as it included our first permitted trip to see the visiting Bayeux Tapestry at the British Museum in London.
+          Yes, it is that time of year again, time for the annual pre-Christmas trip down south seeing friends and relatives, this year with an additional excitement thrown in, as it included our first permitted trip to see the visiting Bayeux Tapestry at the British Museum in London.
            <br />
          <br />
-         We will add the write up and accompanying album for our trip shortly.
+         We started  our trip by calling in to see our friends Moira and Geoff in Cheshire as we traveled en route south, which was great, as it was an opportunity to catch up on respective news and eat home-baked mince pies.
          <br />
          <br />
+         Then we headed off to stay with Bernard's dad. On the Sunday, Bernard's brother was coming over and we had all booked to go out to a popular local gastro-pub for Sunday lunch. However, when we arrived at the said pub, the car park was absolutely overflowing and there was nowhere to park. It looked like at any minute there was going to be a 'road-rage' incident in the car park. When we eventually got parked nearby and entered the pub, it turned out they had cancelled the booking just after we had made it and so we were not on the list and the pub was full! At this point, we decided it would not have been so pleasant anyway, being so busy and noisy and we decided to decamp to the local Waitrose, buy steaks, chips, vegetables for the main course and Christmas pudding and custard for dessert and we returned back to the house, to rustle up a delicious, relaxing dinner within 30 minutes, which everyone enjoyed, so all was well in the end.
+         <br />
+         <br />
+         On the Monday, we had Christmas lunch booked with Jill's brother and his wife at RHS Garden Hyde Hall, which is where we have been for Christmas lunch the past couple of years and it has always been a pleasant occasion. This year, we had invited Bernard's dad, who was happy to join us. It was a very pleasant meal and a chance to look at the garden afterwards.
+         <br />
+         <br />
+         On the Tuesday, it was our long-awaited trip to see the Bayeux tapestry at the British Museum in London. It has been a phenomenally popular event, and extremely difficult to get tickets, so we were very lucky to be able to use our British Museum membership priority booking to acquire tickets for 2 permitted visits. Even so Jill was in a 9-hour booking queue online with 9000 other people! The tapestry however is well worth seeing. We would recommend 2 books to read beforehand, if you have the opportunity to go to the exhibition. The first is <Link href="https://www.amazon.co.uk/Pocket-Bayeux-Tapestry-Emily-Winkler/dp/1851246932" target="_blank" className="underline decoration-[#E6871A] text-[#E6871A] font-semibold" >Pocket Bayeux Tapestry</Link> by Emily A. Winkler and the second is <Link href="https://www.amazon.co.uk/Story-Bayeux-Tapestry-Unravelling-Conquest/dp/0500299226" target="_blank" className="underline decoration-[#E6871A] text-[#E6871A] font-semibold" >The Story of the Bayeux Tapestry: Unravelling the Norman Conquest</Link> by Michael Lewis. In spite of the various grumbles by some earlier visitors to the exhibition about no audio track, queues, timing etc, most of these problems do now seem to have been addressed. We had been advised that there is no point turning up earlier as you will only be allowed entry to the exhibition at precisely the time stated on your ticket, and this advice proved useful. 
+         <br />
+         <br />
+         On the Wednesday, we set off on our return journey home, calling to see Jill's aunt en route who had unfortunately fallen and fractured her wrist several weeks previously. It was good to be able to have the opportunity to call by.
+         <br />
+         <br />
+         <div className="flex flex-col bg-[#CAA906] border-solid border-2 border-black pb-2 pt-2 mr-[0%] ml-[0%] mt-5 mb-4  justify-center text-center">
+                <div className="m-4 p-2 md:p-4 font-semibold  border-solid border-black border-2 bg-[#2E1060]">Click on the image below to open the album of our visit down South and to the Bayeux Tapestry.
+                  <br /> <br />
+                  The individual comments on the photos will take you through the full story of our experience.
+                </div>
+                <br />
+                <br />
+                <Link
+                  href="https://photos.app.goo.gl/Q9AAGmkVX2RDt24VA"
+                  target="_blank"
+                >
+                  <Image
+                    src={RHSHydeHall14122026Titled}
+                    className="block ml-auto mr-auto h-auto w-[90%] md:w-[70%] lg:w-[60%] border-solid border-black border-2 mt-1 mb-11 rounded-[70%]"
+                    alt="Photo of 2026 Christmas lunch at RHS Garden Hyde Hall"
+                  />
+                </Link>
+                </div>
+
+            
+
 
           
           </div>{" "}

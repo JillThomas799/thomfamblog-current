@@ -1,7 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import NovemberBonfire from "./novemberbonfire";
-import "./November2025.css";
 import LennieRecovered from '/public/imagesresized/LennieRecovered.jpg';
 import Keswick10112026 from '/public/imagesresized/Keswick10112026.jpeg';
 import Keswick10112026_2 from '/public/imagesresized/Keswick10112026_2.jpg';
