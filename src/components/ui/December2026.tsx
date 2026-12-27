@@ -7,6 +7,7 @@ import CatAdvent from '/public/imagesresized/CatAdvent.jpg';
 import ChristmasTree2026 from '/public/imagesresized/ChristmasTree2026.jpg';
 import VolunteerChristmasDInner from '/public/imagesresized/VolunteerChristmasDInner.jpg';
 import RHSHydeHall14122026Titled from '/public/imagesresized/RHSHydeHall14122026Titled.jpg';
+import LennieCollapsedTitled from '/public/imagesresized/LennieCollapsedTitled.jpg';
 
 
 
@@ -154,7 +155,7 @@ export default function December2026() {
                   target="_blank"
                 >
                   <Image
-                    src={RHSHydeHall14122026Titled}
+                    src={LennieCollapsedTitled}
                     className="block ml-auto mr-auto h-auto w-[90%] md:w-[70%] lg:w-[60%] border-solid border-black border-2 mt-1 mb-11 rounded-[70%]"
                     alt="Photo of 2026 Christmas lunch at RHS Garden Hyde Hall"
                   />
