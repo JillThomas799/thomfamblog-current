@@ -129,17 +129,13 @@ export default function December2026() {
                   />
                 </Link>
                 </div>
-
-            
-
-
-          
           </div>{" "}
-  </div>
+  </div>  
       </div>
-      </div>
-      
-      
+
+
+
+      </div>      
       </div>  
 </div>
      </div>
