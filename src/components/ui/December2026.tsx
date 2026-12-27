@@ -141,11 +141,14 @@ export default function December2026() {
          <div className="text-md md:text-lg max-w-full font-semibold text-white text-center dark:text-white justify-center items-center">
         <div className="font-semibold py-2 px-12 text-white text-center dark:text-white"> 24th and 25th December 2026</div> {/*End of news date block*/} 
          <div className="font-semibold text-white border-solid border-black border-2 mr-1 ml-1 mb-2 mt-2 px-4 py-4 bg-[#2E1060]">A quiet Christmas, with an additional responsibility - feeding Elena's cat, Gawain....</div> {/*End of news header block*/}
-           <div className="font-semibold text-white border-solid border-black border-2 mr-1 ml-1 mb-2 mt-2 px-4 py-4 bg-[#2E1060]">  Elena and Willow were going to spend a few days with Willow's family in a rented house in Matlock, Derbyshire this year, so Bernard, Jill and Harry were enjoying a quiet Christmas back home with one additional responsibility - feeding and checking on Elena and Willow's cat Gawain.
+           <div className="font-semibold text-white border-solid border-black border-2 mr-1 ml-1 mb-2 mt-2 px-4 py-4 bg-[#2E1060]">  Elena and Willow were going to spend a few days with Willow's family in a rented house in Matlock, Derbyshire for Christmas this year, so Bernard, Jill and Harry were enjoying a quiet Christmas back home with one additional responsibility - feeding and checking on Elena and Willow's cat Gawain.
             <br />
                 <br />
                 On Christmas day morning and Boxing day morning, we went over to Elena's to make sure Gawain was fine.
-                We took him some chicken for his Christmas dinner, which he really enjoyed.
+                We took him some chicken for his Christmas dinner, which he really enjoyed. 
+                 <br />
+                <br />                
+                So, all went well over Christmas and we all had a relaxing time.
 
             <div className="flex flex-col bg-[#CAA906] border-solid border-2 border-black pb-2 pt-2 mr-[0%] ml-[0%] mt-5 mb-4  justify-center text-center">
                 <div className="m-4 p-2 md:p-4 font-semibold  border-solid border-black border-2 bg-[#2E1060]">Click on the image below to open the album of our 2026 Christmas.
