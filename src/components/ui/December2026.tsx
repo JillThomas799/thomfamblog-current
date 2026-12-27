@@ -91,7 +91,7 @@ export default function December2026() {
       <div className="flex flex-col max-w-full leading-1.5 sm:p-2 md:p-2 lg:p-2 m-4 border-gray-800 border-solid border-2 bg-[#CAA906]">
          <div className="text-md md:text-lg max-w-full font-semibold text-white text-center dark:text-white justify-center items-center">
         <div className="font-semibold py-2 px-12 text-white text-center dark:text-white"> 12th - 16th December 2026</div> {/*End of news date block*/} 
-         <div className="font-semibold text-white border-solid border-black border-2 mr-1 ml-1 mb-2 mt-2 px-4 py-4 bg-[#2E1060]">Pre-Christmas visit down South visiting friends and relatives, including a visit to the Bayeux Tapestry,</div> {/*End of news header block*/}
+         <div className="font-semibold text-white border-solid border-black border-2 mr-1 ml-1 mb-2 mt-2 px-4 py-4 bg-[#2E1060]">Pre-Christmas visit down South visiting friends and relatives, including a visit to the Bayeux Tapestry.</div> {/*End of news header block*/}
         <div className="font-semibold text-white border-solid border-black border-2 mr-1 ml-1 mb-2 mt-2 px-4 py-4 bg-[#2E1060]"> 
           Yes, it is that time of year again, time for the annual pre-Christmas trip down south seeing friends and relatives, this year with an additional excitement thrown in, as it included our first permitted trip to see the visiting Bayeux Tapestry at the British Museum in London.
            <br />
@@ -132,6 +132,41 @@ export default function December2026() {
           </div>{" "}
   </div>  
       </div>
+
+
+
+       <div className="mb-20"> 
+      <div className="flex flex-col max-w-full leading-1.5 sm:p-2 md:p-2 lg:p-2 m-4 border-gray-800 border-solid border-2 bg-[#CAA906]">
+         <div className="text-md md:text-lg max-w-full font-semibold text-white text-center dark:text-white justify-center items-center">
+        <div className="font-semibold py-2 px-12 text-white text-center dark:text-white"> 24th and 25th December 2026</div> {/*End of news date block*/} 
+         <div className="font-semibold text-white border-solid border-black border-2 mr-1 ml-1 mb-2 mt-2 px-4 py-4 bg-[#2E1060]">A quiet Christmas, with an additional responsibility - feeding Elena's cat, Gawain....</div> {/*End of news header block*/}
+           <div className="font-semibold text-white border-solid border-black border-2 mr-1 ml-1 mb-2 mt-2 px-4 py-4 bg-[#2E1060]">  Elena and Willow were going to spend a few days with Willow's family in a rented house in Matlock, Derbyshire this year, so Bernard, Jill and Harry were enjoying a quiet Christmas back home with one additional responsibility - feeding and checking on Elena and Willow's cat Gawain.
+
+            <div className="flex flex-col bg-[#CAA906] border-solid border-2 border-black pb-2 pt-2 mr-[0%] ml-[0%] mt-5 mb-4  justify-center text-center">
+                <div className="m-4 p-2 md:p-4 font-semibold  border-solid border-black border-2 bg-[#2E1060]">Click on the image below to open the album of our 2026 Christmas.
+                  <br /> <br />
+                  The individual comments on the photos will take you through the full story of our experience.
+                </div>
+                <br />
+                <br />
+                <Link
+                  href="https://photos.app.goo.gl/DWo76u1iQdDrh2iD7"
+                  target="_blank"
+                >
+                  <Image
+                    src={RHSHydeHall14122026Titled}
+                    className="block ml-auto mr-auto h-auto w-[90%] md:w-[70%] lg:w-[60%] border-solid border-black border-2 mt-1 mb-11 rounded-[70%]"
+                    alt="Photo of 2026 Christmas lunch at RHS Garden Hyde Hall"
+                  />
+                </Link>
+                </div>
+         </div>      
+      </div>  
+      </div>   
+
+
+
+</div>
 
 
 
