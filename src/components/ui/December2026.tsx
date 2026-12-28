@@ -8,6 +8,8 @@ import ChristmasTree2026 from '/public/imagesresized/ChristmasTree2026.jpg';
 import VolunteerChristmasDInner from '/public/imagesresized/VolunteerChristmasDInner.jpg';
 import RHSHydeHall14122026Titled from '/public/imagesresized/RHSHydeHall14122026Titled.jpg';
 import LennieCollapsedTitled from '/public/imagesresized/LennieCollapsedTitled.jpg';
+import RoyalMile122026Titled from '/public/imagesresized/RoyalMile122026Titled.jpg';
+import RomanScotlandBook from '/public/imagesresized/RomanScotlandBook.jpg';
 
 
 
@@ -173,7 +175,72 @@ export default function December2026() {
       </div>   
 
 
+ <div className="mb-20"> 
+      <div className="flex flex-col max-w-full leading-1.5 sm:p-2 md:p-2 lg:p-2 m-4 border-gray-800 border-solid border-2 bg-[#CAA906]">
+         <div className="text-md md:text-lg max-w-full font-semibold text-white text-center dark:text-white justify-center items-center">
+        <div className="font-semibold py-2 px-12 text-white text-center dark:text-white"> 28 December 2026</div> {/*End of news date block*/} 
+         <div className="font-semibold text-white border-solid border-black border-2 mr-1 ml-1 mb-2 mt-2 px-4 py-4 bg-[#2E1060]">Trip to  Edinburgh to see the Roman Scotland: Life at the Edge of Empire exhibition at the National Museum of Scotland.</div> {/*End of news header block*/}
+           <div className="font-semibold text-white border-solid border-black border-2 mr-1 ml-1 mb-2 mt-2 px-4 py-4 bg-[#2E1060]"> 
+            Following on from our recent visit to Melrose and the Trimontium Museum and our work at the Tullie Museum in Carlisle, we went to Edinburgh on the train today to see the Roman Scotland: Life at the Edge of Empire exhibition at the National Museum of Scotland.
+             <br />
+                <br />
+                Too often, views of Roman Britain stop at Hadrian's Wall. In fact, the Empire extended much further north, up to Scotland's central belt and deep into the north-east. This had lasting effects on Scotland’s people and history as the exhibition explored.
+<br />
+                <br />
 
+                The exhibition described itself as aiming to bring the military communities of Rome’s most northern frontier to life through new research, significant loans from across Europe, and previously unseen archaeological discoveries. It offered the opportunity to encounter objects and stories that brought a vibrant and diverse frontier community to life. This included finds from a 2nd century AD Roman fort at Inveresk, East Lothian. Central to the exhibition were two spectacular altars from the fort's Mithraeum (a temple to the god Mithras). 
+                A critical question asked was how local groups dealt with this invasion. The exhibition revealed a wide range of interactions, from bloodshed to diplomacy, and considered their effects.
+                  <br />
+                <br />
+                It was very helpful to have read the accompanying book to the exhibition before the visit (see photo below) as this had photos of many of the exhibits and additional, detailed information regarding them, arranged into chapters catalogued by topic.
+                  <br />
+                <br />
+  <Image
+                  src={ RomanScotlandBook }
+                  className="block ml-auto mr-auto h-auto w-[100%] md:w-[75%] lg:w-[50%] border-solid border-black-400 border-4 mt-1 mb-6 transform transition hover:scale-150"
+                  alt="Photo of the volunteers at the Christmas dinner"
+                />
+                 <br />
+                <br />
+
+                In the late first century AD, prior to the building of Hadrian’s Wall, the Romans had advanced all the way up the north-east coast of Scotland during the campaigns of the governor of Britannia, Agricola, although their hold on the territory was short-lived. Helping to tell this story in the exhibition is a fragment of a wooden writing tablet on loan from Tullie. Remains of the ink handwriting can still be seen, making up part of the address, with the message intended for a member of Agricola’s bodyguard – the governor’s name is visible on the bottom line. This was found during excavations on Annetwell Street in the 1980s, before the museum’s extension was built, within the footprint of the Roman fort at Luguvalium. Alongside the tablet is displayed the earliest-known surviving copy of the Life of Agricola, a somewhat biased biography written by his son-in-law, the historian Tacitus, around AD 98. This copy is from the 9th century and is on loan to the exhibition from the National Library in Rome.
+                 <br />
+                <br />
+                It is very fortunate that in Carlisle the soil conditions have historically allowed for the preservation of organic material such as wood and leather, and Tullie holds a significant collection of wooden writing tablets, although modest in number compared to those found at Vindolanda and the Bloomberg tablets from London. 
+                 <br />
+                <br />
+                A second tablet from Tullie’s collection – this time from Castle Street – is also on loan to the Roman Scotland exhibition. Whereas the Agricola tablet is written in ink, this one originally held a layer of wax, into which the message would have been written using a metal stylus. The message itself is lost, but part of the address can be read, scratched onto the outer surface of the folded pair of tablets. It was sent to somebody either at Luguvalium (Carlisle) or Trimontium (Newstead, near Melrose). The writer must not have known where the addressee would be when the message arrived, but clearly trusted (or hoped?!) that it would reach them, which says a lot for the Roman postal system and the logistics of administration across the empire. This is the only known writing tablet to reference a site in Roman Scotland. Trimontium is recorded as a place name by the 2nd century AD geographer Ptolemy, and a map of the British Isles according to his descriptions is displayed alongside the tablet. The map shows what we would recognise as Scotland bent at a 90 degree angle from the rest of Britain, as Ptolemy didn’t believe it was possible for the habitable world to reach any further north!
+ <br />
+                <br />
+                The exhibition at the National Museum of Scotland is built around recent discoveries from the Roman fort at Inveresk, the highlights of which are two stone altars from the temple of Mithras, one of which is dedicated to the sun god Sol and is carved with a sunbeam halo around the god’s face, which would have been backlit by torchlight. An impression of the effect this would have had is given by projections onto the altars in the exhibition, and is well worth seeing.
+                 <br />
+                <br />
+                The exhibition runs until 18 April 2027 and we had been given a mission by Matthew, the Tullie Museum Roman Curator, to look out for another two objects on loan from  Tullie which apparently were not writing tablets. It took quite a while to find the remaining two exhibits on loan as it was a large exhibition and it was quite busy, but in the end we succeeded! See the album below which includes descriptions and photos of all four of the Tullie exhibitis.
+                <br />
+                <br />
+
+            <div className="flex flex-col bg-[#CAA906] border-solid border-2 border-black pb-2 pt-2 mr-[0%] ml-[0%] mt-5 mb-4  justify-center text-center">
+                <div className="m-4 p-2 md:p-4 font-semibold  border-solid border-black border-2 bg-[#2E1060]">Click on the image below to open the album of our trip to Edinburgh to see the Roman Scotland: Life at the Edge of Empire exhibition at the National Museum of Scotland.
+                  <br /> <br />
+                  The individual comments on the photos will take you through the full story of our experience.
+                </div>
+                <br />
+                <br />
+                <Link
+                  href="https://photos.app.goo.gl/Y7NoHDiGU7N5mMNu7"
+                  target="_blank"
+                >
+                  <Image
+                    src={RoyalMile122026Titled}
+                    className="block ml-auto mr-auto h-auto w-[90%] md:w-[70%] lg:w-[60%] border-solid border-black border-2 mt-1 mb-11 rounded-[70%]"
+                    alt="Photo of Bernard and Jill on the Royal Mile, Edinburgh."
+                  />
+                </Link>
+                </div>
+         </div>      
+      </div>  
+      </div>   
+ </div>   
 </div>
 
 
