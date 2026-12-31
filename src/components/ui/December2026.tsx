@@ -220,7 +220,7 @@ export default function December2026() {
                 <br />
 
             <div className="flex flex-col bg-[#CAA906] border-solid border-2 border-black pb-2 pt-2 mr-[0%] ml-[0%] mt-5 mb-4  justify-center text-center">
-                <div className="m-4 p-2 md:p-4 font-semibold  border-solid border-black border-2 bg-[#2E1060]">Click on the image below to open the album of our trip to Edinburgh to see the Roman Scotland: Life at the Edge of Empire exhibition at the National Museum of Scotland.
+                <div className="m-4 p-2 md:p-4 font-semibold  border-solid border-black border-2 bg-[#2E1060]">Click on the image below to open the album of our trip to Edinburgh to see the Roman Scotland: Life at the Edge of Empire exhibition at the National Museum of Scotland. (Please note that the photos enclosed regarding the exhibition items are not the full range of exhibition items on display, but rather a highlighted selection of them, as the exhibition was too large to represent fully.)
                   <br /> <br />
                   The individual comments on the photos will take you through the full story of our experience.
                 </div>
